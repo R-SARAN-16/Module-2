@@ -41,11 +41,14 @@ Enter the number of rows: 5
 ```
 
 ## 📐 Formula
-The value at position `k` in row `n` is the binomial coefficient:
+The value at position k in row n is calculated using the binomial coefficient:
 
-\[
-C(n,k) = \frac{n!}{k!(n-k)!}
-\]
+**C(n, k) = n! / [k! × (n - k)!]**
+
+Here:
+- **n** represents the row number (starting from 0).
+- **k** represents the position in that row (starting from 0).
+- **!** represents factorial.
 
 ## ✅ Result
 Thus, the Python program to generate Pascal's Triangle for the specified number of rows was executed successfully.
